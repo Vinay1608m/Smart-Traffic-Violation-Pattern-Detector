@@ -84,7 +84,6 @@ This project is a Streamlit web application designed to analyze traffic violatio
 
 ```text
 .
-├── .idea
 ├── artifact file
 │   ├── Agile_Template_v0.1.xlsx
 │   ├── Defect_Tracker Template_v0.1.xlsx
@@ -106,7 +105,7 @@ This project is a Streamlit web application designed to analyze traffic violatio
 │   └── _10_About.py
 ├── generate_cleaned_data.py
 ├── india_states.geojson
-├── Indian_Traffic_Violations.csv
+├── Indian_Traffic_Violations_Dataset.csv
 ├── main.py
 ├── README.md
 ├── requirements.txt
@@ -139,3 +138,4 @@ The main dependencies for this project are listed in the `pyproject.toml` file. 
 
 
 ---
+
