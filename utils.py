@@ -84,15 +84,14 @@ def apply_theme():
         """
     <style>
     /* REMOVE STREAMLIT TOP WHITE HEADER */
-header {
-    visibility: hidden;
-    height: 0px;
-}
-
-/* REMOVE EXTRA TOP SPACE */
-.block-container {
-    padding-top: 0rem !important;
-}
+/* Shrink Streamlit header without hiding controls */
+    header {
+        min-height: 1.2rem !important;
+        height: 1.2rem !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        background: transparent !important;
+    }
 
     :root {
         --dark-navy: #0F0D15;
